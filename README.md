@@ -2,6 +2,8 @@
 
 A lightweight Bash script for Linux systems designed to monitor server performance and retrieve key metrics in real-time directly from the terminal.
 
+https://roadmap.sh/projects/server-stats
+
 ## 🚀 Features
 
 The script automatically collects and displays the following system metrics:
